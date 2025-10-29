@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Powered To-Do List",
+  "description": "A smart to-do list application that leverages the Gemini API to help you break down complex tasks into manageable steps. Stay organized and boost your productivity with AI-powered task suggestions.",
+  "requestFramePermissions": []
+}
